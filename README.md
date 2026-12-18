@@ -13,7 +13,7 @@ When I keep solving the same problem, I turn it into something reusable. These a
 
 I also built a managed package for Salesforce, free to install:
 
-**[Item Rule System](https://github.com/geronimo-olivera/item-rule-system)**: checklists that follow your records. When a record reaches a step, such as an Opportunity moving to Qualification, it creates the tasks that step needs, assigns them to a person or a team, sends reminders and escalations, handles reviews, and can keep the record at that step until they're done. Works on any object with no code, in English and Spanish. [Install 1.0.0](https://github.com/geronimo-olivera/item-rule-system/releases/latest) · [Guides](https://geronimo-olivera.github.io/item-rule-system/)
+**[Item Rule System](https://github.com/geronimo-olivera/item-rule-system)**: checklists that follow your records. When a record reaches a step, such as an Opportunity moving to Qualification, it creates the tasks that step needs, assigns them to a person or a team, sends reminders and escalations, handles reviews, and can keep the record at that step until they're done. Works on any object with no code, in English and Spanish. [Install the latest version](https://github.com/geronimo-olivera/item-rule-system/releases/latest) · [Guides](https://geronimo-olivera.github.io/item-rule-system/)
 
 **Stack:** Apex · SOQL · Lightning Web Components · Flows · Experience Cloud · REST and SOAP APIs · Platform Events · Salesforce CLI
 
